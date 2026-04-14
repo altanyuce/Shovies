@@ -1,0 +1,31 @@
+[
+  {
+    "id": "act_1",
+    "title": "Action One",
+    "description": "High-octane action thriller.",
+    "imdbRating": 8.1,
+    "cast": ["Actor A", "Actor B"],
+    "posterUrl": "https://image.tmdb.org/t/p/w342/2GV3QIQ3Uczdlz7YT1DoP70uQhC.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w780/h8gHn0OzBoaefsYseUByqsmEDMY.jpg"
+  },
+  {
+    "id": "sci_1",
+    "title": "Sci-Fi Series Alpha",
+    "description": "Space exploration and mystery.",
+    "imdbRating": 8.6,
+    "cast": ["Actor C", "Actor D"],
+    "posterUrl": "https://image.tmdb.org/t/p/w342/gEU2QniE6E77NI6lCU6MxlNBvIx.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w780/s16H6tpK2utvwDtzZ8Qy4qm5Emw.jpg"
+  },
+  {
+    "id": "ani_1",
+    "title": "Animated Journey",
+    "description": "A heartfelt animated adventure.",
+    "imdbRating": 7.9,
+    "cast": ["Actor E", "Actor F"],
+    "posterUrl": "https://image.tmdb.org/t/p/w342/gg4zZoTggZmpAQ32qIrP5dtnkEZ.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w780/dKqa850uvbNSCaQCV4Im1XlzEtQ.jpg"
+  }
+]
+
+
